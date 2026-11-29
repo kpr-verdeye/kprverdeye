@@ -2,6 +2,20 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>VERDEYE — Alexey Kupriyanov, Game Audio Designer</title>
+<meta name="description" content="Alexey Kupriyanov (VERDEYE) is a game audio designer. Sound design reels, Resident Evil 2 and Metro Exodus sound redesigns, UE5 + FMOD implementation.">
+<meta name="theme-color" content="#111214">
+<link rel="canonical" href="https://kprverdeye.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VERDEYE">
+<meta property="og:title" content="VERDEYE — Alexey Kupriyanov, Game Audio Designer">
+<meta property="og:description" content="Game audio designer portfolio: sound design reels, sound redesigns and UE5 + FMOD implementation.">
+<meta property="og:url" content="https://kprverdeye.com/">
+<meta property="og:image" content="https://kprverdeye.com/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VERDEYE — Alexey Kupriyanov, Game Audio Designer">
+<meta name="twitter:image" content="https://kprverdeye.com/img/og.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="/favicon.png">
 <style>
@@ -17,11 +31,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 header .w{display:flex;align-items:center;gap:20px;height:56px}
 .brand{display:flex;align-items:center;gap:10px;letter-spacing:.2em;font-size:13px;text-decoration:none;margin-right:auto}
-.ring{width:18px;height:18px;border-radius:50%;border:5px solid var(--gf)}
+.ring{width:18px;height:18px;border-radius:50%;border:5px solid var(--gf)}.brand{line-height:1}.ring{flex:none;transform:translateY(-1px)}.bt{display:block}@supports (text-box:trim-both cap alphabetic){.bt{text-box:trim-both cap alphabetic}.ring{transform:none}}
 nav{display:flex;gap:22px}
 nav button,.lang button{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);padding:6px 0;border-bottom:2px solid transparent}
 nav button[aria-selected=true]{color:var(--fg);border-color:var(--g)}
-.lang{display:flex;gap:10px}.lang button[aria-pressed=true]{color:var(--fg)}
+.lang{display:flex;gap:10px}.hc{font-size:13px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--g);border:1px solid var(--gf);padding:5px 12px;white-space:nowrap}.hc:hover{border-color:var(--g)}.lang button[aria-pressed=true]{color:var(--fg)}
 .hero{text-align:center;padding:96px 0 64px}
 .hero img{width:min(420px,78%);height:auto}
 .hero h1{font-size:clamp(18px,3vw,24px);font-weight:400;letter-spacing:.14em;margin:28px 0 6px}
@@ -34,7 +48,7 @@ h2{font-size:14px;letter-spacing:.2em;text-transform:uppercase;font-weight:400;c
 .chip{border:1px solid var(--line);padding:6px 14px;border-radius:99px;font-size:13px;color:var(--mut)}
 .chip[aria-pressed=true]{color:var(--fg);border-color:var(--c,var(--g))}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
-.card{text-align:left;display:block;width:100%}
+.card{text-align:left;display:block;width:100%;padding:0}
 .card .im{display:block;position:relative;aspect-ratio:16/9;overflow:hidden;background:#0b0c0d}
 .card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
 .card:hover img{transform:scale(1.02)}
@@ -69,8 +83,8 @@ footer{padding:32px 0 48px;border-top:1px solid var(--line);color:var(--mut);fon
 .ab .sk li:before{top:1em}
 .ab .ct{font-size:17px;padding-top:24px;border-top:1px solid var(--line)}
 .hero.c{padding:44px 0 16px}.hero.c img{display:none}.hero.c h1{font-size:clamp(26px,4vw,38px);margin:0 0 8px}
-.reels{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:0 0 8px}
-.rl{display:block;width:100%;text-align:left}
+.reels{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:0 0 40px}
+.rl{display:block;width:100%;text-align:left;padding:0}
 .rl .im{position:relative;display:block;aspect-ratio:16/9;border:4px solid var(--gf);background:#0b0c0d;overflow:hidden;transition:border-color .2s}
 .rl .im img{width:100%;height:100%;object-fit:cover;display:block}
 .rl:hover .im,.rl:focus-visible .im{border-color:var(--g)}
@@ -102,13 +116,14 @@ dialog dt{color:var(--mut)}dd{margin:0}
 .rv{margin-top:18px;border-top:1px solid var(--line);padding-top:18px}.rv .rn{margin:0;font-size:24px}.rv .sub{color:var(--g);letter-spacing:.14em;font-size:12px;text-transform:uppercase;margin:4px 0 10px}.rv .meta{font-size:13px;color:var(--mut);line-height:1.6;word-break:break-word}.rv h4{margin:22px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--g);font-weight:400}.rv p{margin:0 0 8px;font-size:15px;line-height:1.6}.rv .job{margin-top:14px}.rv ul{list-style:none;margin:0 0 6px;padding:0}.rv li{position:relative;padding:3px 0 3px 16px;font-size:15px;line-height:1.55}.rv li:before{content:"";position:absolute;left:0;top:.95em;width:5px;height:5px;border-radius:50%;background:var(--gf)}.rv a{text-decoration:none;border-bottom:1px solid var(--gf);word-break:break-word}
 .frame{position:relative}.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;color-scheme:normal}
 .rf2{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.rf2 .rb{margin-top:12px}.rf2 a:not(.rb){margin-top:12px;font-size:13px;color:var(--mut)}
-@media(max-width:720px){.reels{grid-template-columns:1fr;gap:22px}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}.about img{max-width:240px}.fr{grid-template-columns:repeat(2,1fr)}.hero{padding:56px 0 40px}.hero h1{font-size:22px;letter-spacing:.12em;margin:24px 0 8px}.hero p{font-size:13px;letter-spacing:.18em}.ab .about{grid-template-columns:1fr}.sk{grid-template-columns:1fr}.gm{columns:1}.lang button{font-size:12px;letter-spacing:.08em}header .w{flex-wrap:wrap;height:auto;gap:0 12px}.brand{order:1;height:48px;letter-spacing:.1em}.lang{order:2;height:48px;align-items:center}nav{order:3;flex:0 0 calc(100% + 48px);gap:20px;overflow-x:auto;scrollbar-width:none;margin:0 -24px;padding:0 24px}nav::-webkit-scrollbar{display:none}nav button{font-size:12px;letter-spacing:.1em;white-space:nowrap;padding:11px 0}}
+@media(max-width:720px){.reels{grid-template-columns:1fr;gap:22px}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}.about img{max-width:240px}.fr{grid-template-columns:repeat(2,1fr)}.hero{padding:56px 0 40px}.hero h1{font-size:22px;letter-spacing:.12em;margin:24px 0 8px}.hero p{font-size:13px;letter-spacing:.18em}.ab .about{grid-template-columns:1fr}.sk{grid-template-columns:1fr}.gm{columns:1}.lang button{font-size:12px;letter-spacing:.08em}header .w{flex-wrap:wrap;height:auto;gap:0 12px}.brand{order:1;height:48px;letter-spacing:.1em}.hc{order:2;font-size:12px;letter-spacing:.08em;padding:4px 10px}.lang{order:2;height:48px;align-items:center}nav{order:3;flex:0 0 calc(100% + 48px);gap:20px;overflow-x:auto;scrollbar-width:none;margin:0 -24px;padding:0 24px}nav::-webkit-scrollbar{display:none}nav button{font-size:12px;letter-spacing:.1em;white-space:nowrap;padding:11px 0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head>
 <body>
 <header><div class="w">
-<a class="brand" href="#top"><span class="ring"></span>VERDEYE</a>
+<a class="brand" href="#top"><span class="ring"></span><span class="bt">VERDEYE</span></a>
 <nav role="tablist"><button role="tab" id="t-sd" aria-selected="true" data-i="nav_sd"></button><button role="tab" id="t-m" aria-selected="false" data-i="nav_m" hidden></button><button role="tab" id="t-a" aria-selected="false" data-i="nav_a"></button></nav>
+<a class="hc" href="#contact" data-i="nav_c"></a>
 <div class="lang"><button data-l="en" aria-pressed="true">EN</button><button data-l="ru" aria-pressed="false">RU</button></div>
 </div></header>
 <main id="top"><div class="w">
@@ -125,7 +140,7 @@ dialog dt{color:var(--mut)}dd{margin:0}
 <section><h2 data-i="tracks"></h2><div class="fr"><div data-i="soon"></div><div data-i="soon"></div><div data-i="soon"></div></div></section>
 </div>
 
-<div class="pane" id="p-a" hidden><section class="ab"><div class="about"><img src="img/alexey.jpg" alt="Alexey Kupriyanov"><div><p data-i="about_t"></p><button class="rb" id="rbtn" type="button" data-i="resume"></button></div></div><div class="sk"><div><h3 data-i="tools_h"></h3><h4 data-i="g_mw"></h4><ul><li>FMOD</li><li>Wwise</li></ul><h4 data-i="g_ge"></h4><ul><li>Unreal Engine 5</li><li hidden>Unity</li></ul><h4 data-i="g_daw"></h4><ul><li>Cubase</li><li>Nuendo</li><li hidden>FL Studio</li><li hidden>Reaper</li></ul></div><div><h3 data-i="games_h"></h3><ul class="gm"><li>Silent Hill 2</li><li>Resident Evil 2 Remake</li><li>Pathologic 2</li><li>Little Nightmares</li><li>Inside</li><li>Beholder</li><li>The Witcher 3</li><li>Red Dead Redemption 2</li><li>Baldur's Gate 3</li><li>The Last of Us Part II</li><li>A Plague Tale: Innocence</li><li>Life Is Strange</li></ul></div></div><div class="ct"><a href="https://t.me/kpr_verdeye" target="_blank" rel="noopener">Telegram</a><a href="https://www.instagram.com/kpr_verdeye" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@VERDEYE" target="_blank" rel="noopener">YouTube</a><a href="#" class="cp" data-copy="alexey.kupriyanov.dm@gmail.com">alexey.kupriyanov.dm@gmail.com</a></div></section></div>
+<div class="pane" id="p-a" hidden><section class="ab"><div class="about"><img src="img/alexey.jpg" alt="Alexey Kupriyanov" width="560" height="746" loading="lazy" decoding="async"><div><p data-i="about_t"></p><button class="rb" id="rbtn" type="button" data-i="resume"></button></div></div><div class="sk"><div><h3 data-i="tools_h"></h3><h4 data-i="g_mw"></h4><ul><li>FMOD</li><li>Wwise</li></ul><h4 data-i="g_ge"></h4><ul><li>Unreal Engine 5</li><li hidden>Unity</li></ul><h4 data-i="g_daw"></h4><ul><li>Cubase</li><li>Nuendo</li><li hidden>FL Studio</li><li hidden>Reaper</li></ul></div><div><h3 data-i="games_h"></h3><ul class="gm"><li>Silent Hill 2</li><li>Resident Evil 2 Remake</li><li>Pathologic 2</li><li>Little Nightmares</li><li>Inside</li><li>Beholder</li><li>The Witcher 3</li><li>Red Dead Redemption 2</li><li>Baldur's Gate 3</li><li>The Last of Us Part II</li><li>A Plague Tale: Innocence</li><li>Life Is Strange</li></ul></div></div><div class="ct"><a href="https://t.me/kpr_verdeye" target="_blank" rel="noopener">Telegram</a><a href="https://www.instagram.com/kpr_verdeye" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@VERDEYE" target="_blank" rel="noopener">YouTube</a><a href="#" class="cp" data-copy="alexey.kupriyanov.dm@gmail.com">alexey.kupriyanov.dm@gmail.com</a></div></section></div>
 <section id="contact"><h2 data-i="ct_h"></h2><div class="ct"><a href="https://t.me/kpr_verdeye" target="_blank" rel="noopener">Telegram</a><a href="https://www.instagram.com/kpr_verdeye" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@VERDEYE" target="_blank" rel="noopener">YouTube</a><a href="#" class="cp" data-copy="alexey.kupriyanov.dm@gmail.com">alexey.kupriyanov.dm@gmail.com</a></div></section>
 </div></main>
 <dialog id="dlg"><div class="in"><button class="x" id="cl" data-i="close"></button><div id="dc"></div></div></dialog>
@@ -134,8 +149,8 @@ dialog dt{color:var(--mut)}dd{margin:0}
 <dialog id="rs"><div class="in"><div class="rt"><div class="lg"><button type="button" data-r="ru" aria-pressed="false">RU</button><button type="button" data-r="en" aria-pressed="false">EN</button></div><button class="x" id="cl3" type="button" data-i="close"></button></div><div class="rf2"><a class="rb" id="rdl" href="#" download data-i="rdl"></a><a id="rnt" href="#" target="_blank" rel="noopener" data-i="rnt"></a></div><div class="rv" id="rv"></div></div></dialog>
 <script>
 var SHOW_MUSIC=false;
-var T={en:{nav_sd:"Sound Design",nav_m:"Music",nav_a:"About",credits:"Credits & asset licenses",ar:"Read breakdown",sn:"Soon",tools_h:"Skills & tools",g_mw:"Audio engines",g_ge:"Game engines",g_daw:"DAWs",games_h:"Games I love for their sound and atmosphere",sub:"Game Audio Designer",watchv:"Watch on Vimeo",reel_c:"Creative / Sound Design Reel",reel_cd:"Sound design, redesigns, ambience, Foley",reel_t:"Technical / Implementation Reel",reel_td:"FMOD, Wwise, Unreal Engine 5 implementation",reel:"Showreel — coming soon",reel_m:"Music reel — coming soon",tracks:"Tracks",work:"Selected work",about_h:"About",about_t:"I’m a sound designer specializing in game audio and creating sound from scratch.\nI work across the full process, from finding and recording source material to processing and integrating it into a project.\nBelow you can see my current work and download my resume. I’m open to new projects and interesting challenges.",fr_h:"Field recording",soon:"Coming soon",ct_h:"Contact",foot:"Best experienced with headphones.",close:"Close",resume:"Resume",rdl:"Download PDF",rnt:"Open in a new tab",copied:"Copied!",all:"All",games:"Games",redesign:"Redesign",adv:"Motion",eng:"Audio Engine",role:"Role",tools:"Tools",layers:"Audio Work",impl:"Implementation",ph:"Breakdown coming soon.",watch:"Watch on YouTube"},
-ru:{nav_sd:"Аудио дизайн",nav_m:"Музыка",nav_a:"Обо мне",credits:"Авторство и лицензии ассетов",ar:"Читать разбор",sn:"Скоро",tools_h:"Навыки и инструменты",g_mw:"Аудиодвижки",g_ge:"Игровые движки",g_daw:"DAW",games_h:"Игры, чей звук и атмосфера мне нравятся",sub:"Game Audio Designer",watchv:"Смотреть на Vimeo",reel_c:"Creative / Sound Design Reel",reel_cd:"Саунд-дизайн, редизайны, эмбиент, Foley",reel_t:"Technical / Implementation Reel",reel_td:"Имплементация: FMOD, Wwise, Unreal Engine 5",reel:"Шоурил — скоро",reel_m:"Музыкальный шоурил — скоро",tracks:"Треки",work:"Избранные работы",about_h:"Обо мне",about_t:"Я саунд-дизайнер, специализирующийся на игровом аудио и создании звука с нуля.\nРаботаю на всех этапах — от поиска и записи исходного материала до его обработки и интеграции в проект.\nНиже можно посмотреть мои актуальные работы и скачать резюме — открыт к новым проектам и интересным задачам.",fr_h:"Полевые записи",soon:"Скоро",ct_h:"Контакты",foot:"Лучше слушать в наушниках.",close:"Закрыть",resume:"Резюме",rdl:"Скачать PDF",rnt:"Открыть в новой вкладке",copied:"Скопировано!",all:"Все",games:"Игры",redesign:"Редизайн",adv:"Реклама",eng:"Аудиодвижок",role:"Роль",tools:"Инструменты",layers:"Аудио работа",impl:"Реализация",ph:"Разбор скоро.",watch:"Смотреть на YouTube"}};
+var T={en:{nav_sd:"Sound Design",nav_m:"Music",nav_a:"About",nav_c:"Contact",credits:"Credits & asset licenses",ar:"Read breakdown",sn:"Soon",tools_h:"Skills & tools",g_mw:"Audio engines",g_ge:"Game engines",g_daw:"DAWs",games_h:"Games I love for their sound and atmosphere",sub:"Game Audio Designer",watchv:"Watch on Vimeo",reel_c:"Creative / Sound Design Reel",reel_cd:"Sound design, redesigns, ambience, Foley",reel_t:"Technical / Implementation Reel",reel_td:"FMOD, Wwise, Unreal Engine 5 implementation",reel:"Showreel — coming soon",reel_m:"Music reel — coming soon",tracks:"Tracks",work:"Selected work",about_h:"About",about_t:"I’m a sound designer specializing in game audio and creating sound from scratch.\nI work across the full process, from finding and recording source material to processing and integrating it into a project.\nBelow you can see my current work and download my resume. I’m open to new projects and interesting challenges.",fr_h:"Field recording",soon:"Coming soon",ct_h:"Contact",foot:"Best experienced with headphones.",close:"Close",resume:"Resume",rdl:"Download PDF",rnt:"Open in a new tab",copied:"Copied!",all:"All",games:"Games",redesign:"Redesign",adv:"Motion",eng:"Audio Engine",role:"Role",tools:"Tools",layers:"Audio Work",impl:"Implementation",ph:"Breakdown coming soon.",watch:"Watch on YouTube"},
+ru:{nav_sd:"Аудио дизайн",nav_m:"Музыка",nav_a:"Обо мне",nav_c:"Контакты",credits:"Авторство и лицензии ассетов",ar:"Читать разбор",sn:"Скоро",tools_h:"Навыки и инструменты",g_mw:"Аудиодвижки",g_ge:"Игровые движки",g_daw:"DAW",games_h:"Игры, чей звук и атмосфера мне нравятся",sub:"Game Audio Designer",watchv:"Смотреть на Vimeo",reel_c:"Creative / Sound Design Reel",reel_cd:"Саунд-дизайн, редизайны, эмбиент, Foley",reel_t:"Technical / Implementation Reel",reel_td:"Имплементация: FMOD, Wwise, Unreal Engine 5",reel:"Шоурил — скоро",reel_m:"Музыкальный шоурил — скоро",tracks:"Треки",work:"Избранные работы",about_h:"Обо мне",about_t:"Я саунд-дизайнер, специализирующийся на игровом аудио и создании звука с нуля.\nРаботаю на всех этапах — от поиска и записи исходного материала до его обработки и интеграции в проект.\nНиже можно посмотреть мои актуальные работы и скачать резюме — открыт к новым проектам и интересным задачам.",fr_h:"Полевые записи",soon:"Скоро",ct_h:"Контакты",foot:"Лучше слушать в наушниках.",close:"Закрыть",resume:"Резюме",rdl:"Скачать PDF",rnt:"Открыть в новой вкладке",copied:"Скопировано!",all:"Все",games:"Игры",redesign:"Редизайн",adv:"Реклама",eng:"Аудиодвижок",role:"Роль",tools:"Инструменты",layers:"Аудио работа",impl:"Реализация",ph:"Разбор скоро.",watch:"Смотреть на YouTube"}};
 var P=[
 {id:"rpg",img:"",c:"var(--b)",n:"PROJECT 002",t:["eng"],yt:"",ti:"UE5 / Wwise Integration",soon:1,
  d:{en:"Interactive soundscape for an RPG tavern and cellar, built with Wwise in Unreal Engine 5.",ru:"Интерактивный звуковой ландшафт для RPG-таверны и подвала на Wwise в Unreal Engine 5."},
@@ -155,10 +170,10 @@ var P=[
  d:{en:"A personal sound redesign exercise on an existing Spotify animation. I rebuilt the sound design and composed original music to explore how audio shapes its rhythm, movement and atmosphere. Completed in 3 hours.",ru:"Личное упражнение: редизайн звука существующей анимации Spotify. Я заново сделал звук и написал оригинальную музыку, чтобы понять, как аудио задаёт ритм, движение и атмосферу. Сделано за 3 часа."},
  r:{en:"Sound design, music",ru:"Звуковой дизайн, музыка"},tl:{en:"Soundly library, personal recordings, original music",ru:"Библиотека Soundly, личные записи, оригинальная музыка"},
  ly:{en:"SFX",ru:"SFX"},im:{en:"1 week (September 30, 2026)",ru:"1 неделя (30 сентября 2026 года)"},dis:{en:"Unofficial, non-commercial fan project for educational and portfolio purposes. Original animation by Vincent Schwenk, Vitaly Grossmann and Oddfellows TV. No ownership is claimed over the animation or Spotify brand assets.",ru:"Неофициальный некоммерческий фан-проект в учебных и портфолио-целях. Оригинальная анимация: Vincent Schwenk, Vitaly Grossmann, Oddfellows TV. Права на анимацию и бренд Spotify мне не принадлежат."}}];
-var R=[{id:"1250697723",k:"c"},{id:"",k:"t"}],TH={},AR={},FT={};
+var R=[{id:"1250697723",k:"c",img:"img/reel-creative.jpg",h:"creative"},{id:"",k:"t",h:"technical"}],NI={},TH={},AR={},FT={};
 var L="en",F="all",$=function(s){return document.querySelector(s)},tc={games:"var(--gf)",redesign:"var(--gf)",adv:"var(--p)",eng:"var(--b)"};
 function g(v){return typeof v=="string"?v:v[L]}
-function reelsHtml(){var t=T[L];return R.map(function(r,i){var on=!!r.id;return '<button class="rl'+(on?'':' off')+'" '+(on?'data-reel="'+i+'"':'aria-disabled="true"')+'><span class="im">'+(TH[r.id]?'<img src="'+TH[r.id]+'" alt="">':'')+(on?'<span class="pb"><i></i></span>':'<span class="ph">'+t.soon+'</span>')+'</span><h3>'+t['reel_'+r.k]+'</h3><small>'+t['reel_'+r.k+'d']+'</small></button>'}).join('')}
+function reelsHtml(){var t=T[L];return R.map(function(r,i){var on=!!r.id;return '<button class="rl'+(on?'':' off')+'" '+(on?'data-reel="'+i+'"':'aria-disabled="true"')+'><span class="im">'+(function(){var u=NI[r.id]?TH[r.id]:(r.img||TH[r.id]);return u?'<img src="'+u+'" alt="" loading="lazy" decoding="async"'+(r.img&&!NI[r.id]?' onerror="NI[\''+r.id+'\']=1;$(\'#reels\').innerHTML=reelsHtml()"':'')+'>':''})()+(on?'<span class="pb"><i></i></span>':'<span class="ph">'+t.soon+'</span>')+'</span><h3>'+t['reel_'+r.k]+'</h3><small>'+t['reel_'+r.k+'d']+'</small></button>'}).join('')}
 function thumbs(){var ids=R.map(function(r){return r.id}).concat(P.map(function(p){return p.vm})).filter(Boolean);ids.forEach(function(id){if(FT[id])return;FT[id]=1;try{fetch('https://vimeo.com/api/oembed.json?url='+encodeURIComponent('https://vimeo.com/'+id)+'&width=960').then(function(x){return x.json()}).then(function(j){if(!j)return;if(j.width&&j.height){AR[id]=j.width+'/'+j.height;document.querySelectorAll('.vid[data-v="'+id+'"]').forEach(function(e){e.style.aspectRatio=AR[id]})}if(j.thumbnail_url){TH[id]=j.thumbnail_url;$("#reels").innerHTML=reelsHtml()}}).catch(function(){})}catch(e){}})}
 function openReel(i){var r=R[i],t=T[L],n=t['reel_'+r.k];$("#reelc").innerHTML='<h3>'+n+'</h3><div class="vid" data-v="'+r.id+'" style="aspect-ratio:'+(AR[r.id]||'16/9')+'"><iframe src="https://player.vimeo.com/video/'+r.id+'?autoplay=1&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="'+n+' | VERDEYE" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>';$("#reeld").showModal()}
 function render(){
@@ -169,7 +184,7 @@ function render(){
  $("#chips").innerHTML=ch;
  $("#reels").innerHTML=reelsHtml();thumbs();
  $("#grid").innerHTML=P.filter(function(p){return F=="all"||p.t.indexOf(F)>-1}).map(function(p){
-  return '<button class="card" data-p="'+p.id+'" style="--c:'+p.c+'"><span class="im">'+(p.img?'<img src="'+p.img+'" alt="'+p.ti+'">'+(p.soon?'<span class="badge">'+T[L].soon+'</span>':''):'<span class="ph">'+T[L].sn+'</span>')+'</span><h3>'+p.ti+'</h3><small>'+p.t.map(function(k){return T[L][k]}).join(", ")+'</small><span class="bar"></span></button>'}).join("");
+  return '<button class="card" data-p="'+p.id+'" style="--c:'+p.c+'"><span class="im">'+(p.img?'<img src="'+p.img+'" alt="'+p.ti+'" width="1280" height="720" loading="lazy" decoding="async">'+(p.soon?'<span class="badge">'+T[L].soon+'</span>':''):'<span class="ph">'+T[L].sn+'</span>')+'</span><h3>'+p.ti+'</h3><small>'+p.t.map(function(k){return T[L][k]}).join(", ")+'</small><span class="bar"></span></button>'}).join("");
 }
 function open(id){
  var p=P.filter(function(x){return x.id==id})[0],t=T[L];
@@ -185,24 +200,41 @@ function resume(l){$("#rv").innerHTML=RS[l];$("#rs").scrollTop=0;$("#rdl").href=
 document.addEventListener("click",function(e){
  var cp=e.target.closest("[data-copy]");if(cp){e.preventDefault();copy(cp);return}
  var c=e.target.closest("[data-p]"),f=e.target.closest("[data-f]"),l=e.target.closest("[data-l]");
- if(c)open(c.dataset.p);
+ if(c)location.hash="work-"+c.dataset.p;
  var rb=e.target.closest("#rbtn");if(rb){$("#rs").showModal();resume(L)}
  var rl=e.target.closest("[data-r]");if(rl)resume(rl.dataset.r);
  var a=e.target.closest("[data-a]");if(a)art(a.dataset.a);
  if(f){F=f.dataset.f;render()}
- if(l){L=l.dataset.l;try{localStorage.setItem("lang",L)}catch(x){}render()}
+ if(l){L=l.dataset.l;render()}
  if(e.target==$("#dlg")||e.target.id=="cl")$("#dlg").close();
  if(e.target==$("#art")||e.target.id=="cl2")$("#art").close();
  if(e.target==$("#rs")||e.target.id=="cl3")$("#rs").close();
 });
-document.addEventListener("click",function(e){var b=e.target.closest("[data-reel]");if(b)openReel(+b.dataset.reel);if(e.target==$("#reeld")||e.target.id=="cl4")$("#reeld").close()});
+document.addEventListener("click",function(e){var b=e.target.closest("[data-reel]");if(b)location.hash="reel-"+R[+b.dataset.reel].h;if(e.target==$("#reeld")||e.target.id=="cl4")$("#reeld").close()});
 $("#reeld").addEventListener("close",function(){$("#reelc").innerHTML=""});
 $("#dlg").addEventListener("close",function(){$("#dc").innerHTML=""});
 $("#art").addEventListener("close",function(){$("#ac").innerHTML=""});
 
-function tab(k){["sd","m","a"].forEach(function(x){$("#p-"+x).hidden=x!=k;$("#t-"+x).setAttribute("aria-selected",x==k)});$("#contact").hidden=k=="a";$(".hero").classList.toggle("c",k=="a");window.scrollTo(0,0)}
-["sd","m","a"].forEach(function(x){$("#t-"+x).onclick=function(){tab(x)}});
+function tab(k){var ch=!$("#p-"+k)||$("#p-"+k).hidden;["sd","m","a"].forEach(function(x){$("#p-"+x).hidden=x!=k;$("#t-"+x).setAttribute("aria-selected",x==k)});$("#contact").hidden=k=="a";$(".hero").classList.toggle("c",k=="a");if(ch)window.scrollTo(0,0)}
+var HT={sd:"sound-design",m:"music",a:"about"};
+["sd","m","a"].forEach(function(x){$("#t-"+x).onclick=function(){if(location.hash=="#"+HT[x])go();else location.hash=HT[x]}});
 if(SHOW_MUSIC)$("#t-m").hidden=false;
-try{var s=localStorage.getItem("lang");if(s=="ru"||s=="en")L=s}catch(x){}
-render();
+function curTab(){return $("#p-a").hidden?($("#p-m").hidden?"sd":"m"):"a"}
+function setHash(h){try{history.replaceState(null,"","#"+h)}catch(e){location.hash=h}}
+function closeAll(){["#dlg","#art","#reeld"].forEach(function(i){var d=$(i);if(d.open)d.close()})}
+function go(){
+ var h=decodeURIComponent(location.hash.slice(1)),m;
+ if(m=/^work-(.+)$/.exec(h)){if(P.some(function(x){return x.id==m[1]})){if(!$("#dlg").open){closeAll();open(m[1])}return}}
+ else if(m=/^reel-(.+)$/.exec(h)){var i=R.findIndex(function(r){return r.h==m[1]&&r.id});if(i>-1){if(!$("#reeld").open){closeAll();openReel(i)}return}}
+ closeAll();
+ if(h=="about")tab("a");
+ else if(h=="music"&&SHOW_MUSIC)tab("m");
+ else if(h=="contact"){if(curTab()=="a")tab("sd");$("#contact").scrollIntoView()}
+ else tab("sd");
+}
+function dlgClosed(){if(/^(work|reel)-/.test(decodeURIComponent(location.hash.slice(1))))setHash(HT[curTab()])}
+$("#dlg").addEventListener("close",dlgClosed);$("#reeld").addEventListener("close",dlgClosed);
+window.addEventListener("hashchange",go);
+document.addEventListener("click",function(e){var c=e.target.closest(".hc");if(c){e.preventDefault();if(location.hash=="#contact")go();else location.hash="contact"}});
+render();go();
 </script></body></html>
